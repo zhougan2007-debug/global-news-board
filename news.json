@@ -1,15 +1,51 @@
 {
- "updated_at": "2027-01-02 04:37:35 北京时间",
+ "updated_at": "2027-01-02 06:36:09 北京时间",
  "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
  "items": [
   {
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "title": "这些常见药千万别随便乱吃！严重时可能危及生命",
+   "summary": "“抗菌药物=消炎药”吗？",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
+   "published": "2027-01-02 06:30",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "source": "BBC国际",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 04:09",
+   "published": "2027-01-02 06:20",
    "category": "政治军事",
    "importance": "重大"
+  },
+  {
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more tha…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 05:48",
+   "category": "灾害天气",
+   "importance": "一般"
+  },
+  {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considerin…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 04:52",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 04:38",
+   "category": "社会",
+   "importance": "突发"
   },
   {
    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -19,24 +55,6 @@
    "published": "2027-01-02 03:52",
    "category": "社会",
    "importance": "突发"
-  },
-  {
-   "title": "Truck explosion in New York City injures eight people",
-   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 03:12",
-   "category": "社会",
-   "importance": "突发"
-  },
-  {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considerin…",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 03:10",
-   "category": "政治军事",
-   "importance": "一般"
   },
   {
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -63,15 +81,6 @@
    "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-02 01:12",
    "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 00:37",
-   "category": "灾害天气",
    "importance": "一般"
   },
   {
@@ -278,15 +287,6 @@
    "source": "中新网",
    "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml",
    "published": "2027-01-01 21:51",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "四川乐山市博物馆焕新开馆 长城文化主题展开展",
-   "summary": "1月1日，成都大学世界文化遗产研究院向乐山大佛文物保护管理委员会赠送艺术作品。中新社记者 刘忠俊 摄 1月1日，游客在乐山市博物馆参观长城文化主题展。中新社记者 刘忠俊 摄 1月1日，乐山市博物馆焕新开馆活动现场。中新社记者 刘忠俊 摄 1…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758760.shtml",
-   "published": "2027-01-01 21:50",
    "category": "社会",
    "importance": "一般"
   },
