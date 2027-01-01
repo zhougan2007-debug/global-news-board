@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全球大事</title>
+<style>
+:root{--bg:#0b0f17;--panel:rgba(255,255,255,.045);--border:rgba(255,255,255,.09);
+--text:#e8ecf3;--muted:#9aa7ba;--faint:#6b788c;--gold:#e8b94a;--red:#ff5a5e;
+--orange:#ff9f43;--blue:#4da3ff;--green:#3ddc97}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 85% -5%,rgba(232,185,74,.14),transparent 60%),
+radial-gradient(800px 500px at -10% 10%,rgba(77,163,255,.12),transparent 60%),var(--bg);
+color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+-webkit-text-size-adjust:100%}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px 48px}
+h1{margin:4px 0 2px;font-size:30px;letter-spacing:.02em}
+h1 .gold{background:linear-gradient(90deg,#f5d67b,#e8b94a,#c98f1f);
+-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{color:var(--muted);font-size:12.5px;margin-top:6px;line-height:1.6}
+.warn{background:rgba(255,90,94,.14);border:1px solid rgba(255,90,94,.45);color:#ffb3b5;
+border-radius:10px;padding:10px 12px;margin:12px 0;font-size:13px}
+.tabs{position:sticky;top:8px;z-index:5;display:flex;gap:6px;flex-wrap:wrap;
+margin:16px 0 14px;padding:6px;border-radius:14px;background:rgba(13,18,28,.82);
+backdrop-filter:blur(10px);border:1px solid var(--border)}
+.tab{flex:1 1 auto;border:0;cursor:pointer;padding:9px 6px;border-radius:10px;
+background:transparent;color:var(--muted);font-size:14px;white-space:nowrap}
+.tab small{display:block;font-size:10.5px;color:var(--faint);margin-top:2px}
+.tab.active{background:linear-gradient(135deg,#f0cd6e,#d9a52e);color:#241a02;font-weight:700}
+.tab.active small{color:#5c4708}
+.card{display:block;text-decoration:none;color:inherit;background:var(--panel);
+border:1px solid var(--border);border-radius:14px;padding:14px 15px;margin:0 0 10px;
+animation:rise .45s ease both;animation-delay:calc(var(--i)*35ms)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.card{animation:none}}
+.card:active{border-color:rgba(232,185,74,.55)}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+.badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}
+.b-突发{background:rgba(255,90,94,.18);color:#ff8a8d;border:1px solid rgba(255,90,94,.5)}
+.b-重大{background:rgba(255,159,67,.16);color:#ffb26b;border:1px solid rgba(255,159,67,.5)}
+.b-重要{background:rgba(77,163,255,.15);color:#8fc3ff;border:1px solid rgba(77,163,255,.45)}
+.b-一般{background:rgba(154,167,186,.14);color:var(--muted);border:1px solid var(--border)}
+.b-cat{background:rgba(232,185,74,.13);color:#f0cd6e;border:1px solid rgba(232,185,74,.4)}
+.title{font-size:17px;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.summary{color:var(--muted);font-size:13.5px;line-height:1.65;margin-top:6px;overflow-wrap:anywhere}
+.foot{color:var(--faint);font-size:12px;margin-top:9px}
+.empty{color:var(--muted);text-align:center;padding:42px 0;font-size:14px}
+.skeleton{height:104px;border-radius:14px;margin-bottom:10px;
+background:linear-gradient(100deg,rgba(255,255,255,.04) 40%,rgba(255,255,255,.09) 50%,rgba(255,255,255,.04) 60%);
+background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+</style></head><body>
+<div class="wrap">
+<h1><span class="gold">全球大事</span></h1>
+<div class="meta" id="meta">加载中…</div>
+<div id="stale"></div>
+<nav class="tabs" id="tabs"></nav>
+<main id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></main>
+<div class="meta">来源：BBC中文 · BBC国际 · 德国之声 · 中新网（公开RSS聚合）。点击卡片看原文，分类与重要性为关键词自动判定，仅供参考。</div>
+</div>
+<script>
+const CATS=['全部','政治军事','经济金融','科技','社会','灾害天气'];
+let DATA=null,curCat='全部';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function nextUpdate(){
+  // cron "7 */2 * * *" (UTC) = 北京时间偶数整点后7分钟
+  const bj=new Date(Date.now()+8*3600*1000);
+  for(let add=0;add<3;add++){
+    for(let h=0;h<24;h+=2){
+      const cand=Date.UTC(bj.getUTCFullYear(),bj.getUTCMonth(),bj.getUTCDate()+add,h,7)-8*3600*1000;
+      if(cand>Date.now())return cand;
+    }
+  }
+  return null;
+}
+function renderMeta(){
+  if(!DATA)return;
+  const nxt=nextUpdate();
+  const mins=nxt?Math.max(0,Math.round((nxt-Date.now())/60000)):null;
+  const nxtTxt=nxt?new Date(nxt+8*3600*1000).toISOString().slice(11,16):'';
+  $('meta').textContent='更新于 '+DATA.updated_at+' · 下次更新约 '+nxtTxt+'（'+mins+'分钟后）· 页面每10分钟自动查新数据';
+  const t=Date.parse(DATA.updated_at.replace(' 北京时间','').replace(' ','T')+'+08:00');
+  $('stale').innerHTML=(Date.now()-t>3*3600*1000)
+    ?'<div class="warn">⚠️ 数据已超过3小时没更新，可能源站或定时任务出了问题。</div>':'';
+}
+function renderTabs(){
+  const items=DATA.items||[];
+  $('tabs').innerHTML=CATS.map(c=>{
+    const n=c==='全部'?items.length:items.filter(i=>i.category===c).length;
+    return '<button class="tab'+(c===curCat?' active':'')+'" data-cat="'+c+'">'+c+'<small>'+n+'条</small></button>';
+  }).join('');
+}
+function renderList(){
+  const items=(DATA.items||[]).filter(i=>curCat==='全部'||i.category===curCat);
+  if(!items.length){$('list').innerHTML='<div class="empty">这一类暂时没有新闻。</div>';return}
+  $('list').innerHTML=items.map((it,i)=>
+    '<a class="card" style="--i:'+Math.min(i,15)+'" href="'+esc(it.url)+'" target="_blank" rel="noopener">'
+    +'<div class="badges"><span class="badge b-'+esc(it.importance)+'">'+esc(it.importance)+'</span>'
+    +'<span class="badge b-cat">'+esc(it.category)+'</span></div>'
+    +'<div class="title">'+esc(it.title)+'</div>'
+    +(it.summary?'<div class="summary">'+esc(it.summary)+'</div>':'')
+    +'<div class="foot">'+esc(it.source)+(it.published?' · '+esc(it.published):'')+' · 点开看原文 ›</div></a>'
+  ).join('');
+}
+function render(){renderMeta();renderTabs();renderList()}
+$('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('.tab');if(!b)return;
+  curCat=b.dataset.cat;renderTabs();renderList();window.scrollTo(0,0);
+});
+function load(first){
+  fetch('news.json?t='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(d=>{
+      if(!first&&DATA&&d.updated_at===DATA.updated_at){renderMeta();return}
+      DATA=d;render();
+    })
+    .catch(e=>{if(first)$('meta').textContent='数据加载失败：'+e});
+}
+load(true);
+setInterval(()=>load(false),10*60*1000);
+setInterval(renderMeta,60000);
+</script></body></html>
