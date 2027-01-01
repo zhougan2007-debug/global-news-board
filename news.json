@@ -1,7 +1,16 @@
 {
- "updated_at": "2027-01-02 00:54:18 北京时间",
+ "updated_at": "2027-01-02 02:44:13 北京时间",
  "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
  "items": [
+  {
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 01:37",
+   "category": "灾害天气",
+   "importance": "突发"
+  },
   {
    "title": "Powerful storm threatens second tornado near Los Angeles",
    "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
@@ -244,15 +253,6 @@
    "published": "2027-01-01 21:44",
    "category": "政治军事",
    "importance": "一般"
-  },
-  {
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 21:10",
-   "category": "灾害天气",
-   "importance": "突发"
   },
   {
    "title": "亚洲银行防黑客重启人工审核",
