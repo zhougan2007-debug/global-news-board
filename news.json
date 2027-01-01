@@ -1,7 +1,52 @@
 {
- "updated_at": "2027-01-02 02:44:13 北京时间",
+ "updated_at": "2027-01-02 04:37:35 北京时间",
  "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
  "items": [
+  {
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 04:09",
+   "category": "政治军事",
+   "importance": "重大"
+  },
+  {
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 03:52",
+   "category": "社会",
+   "importance": "突发"
+  },
+  {
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 03:12",
+   "category": "社会",
+   "importance": "突发"
+  },
+  {
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considerin…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 03:10",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for off…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 02:18",
+   "category": "政治军事",
+   "importance": "一般"
+  },
   {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -12,6 +57,15 @@
    "importance": "突发"
   },
   {
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strik…",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 01:12",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
    "title": "Powerful storm threatens second tornado near Los Angeles",
    "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
    "source": "BBC国际",
@@ -19,15 +73,6 @@
    "published": "2027-01-02 00:37",
    "category": "灾害天气",
    "importance": "一般"
-  },
-  {
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 00:22",
-   "category": "政治军事",
-   "importance": "重大"
   },
   {
    "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
@@ -327,15 +372,6 @@
    "importance": "重大"
   },
   {
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 18:41",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
    "title": "英國18歲或以下終身禁煙令元旦日實施",
    "summary": "從2027年元旦日起，英國任何年滿18歲的人士，今後都無法合法購買香煙或煙草，政府旨在以此培育無煙一代。",
    "source": "BBC中文",
@@ -360,15 +396,6 @@
    "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01 14:25",
    "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggressio…",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 14:13",
-   "category": "政治军事",
    "importance": "一般"
   },
   {
@@ -507,38 +534,11 @@
    "importance": "重大"
   },
   {
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 01:51",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 01:09",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
    "title": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
    "summary": "中國國家主席習近平於12月31日發表2027年新年賀詞，談過去一年中國在國際外交上的「積極作用」；對台論述不再稱「統一大勢不可阻擋」，而是希望台灣同胞一同參與「和平發展大業」。",
    "source": "BBC中文",
    "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-31 23:58",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "陈吉宁、王忠林等被罢免人大代表资格",
-   "summary": "中国全国人大常委会12月31日发布公告，宣布前上海市委书记陈吉宁、前湖北省委书记王忠林等6人的全国人大代表资格终止。陈吉宁曾被视为有望晋升中共政治局常委的人选之一，今年11月被宣布接受调查。",
-   "source": "德国之声",
-   "url": "https://www.dw.com/zh/陈吉宁、王忠林等被罢免人大代表资格/a-80326908?maca=chi-rss-chi-all-1127-rdf",
-   "published": "2026-12-31 23:18",
    "category": "社会",
    "importance": "一般"
   }
