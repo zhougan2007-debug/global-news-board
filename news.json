@@ -1,7 +1,16 @@
 {
- "updated_at": "2027-01-02 00:24:25 北京时间",
+ "updated_at": "2027-01-02 00:54:18 北京时间",
  "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
  "items": [
+  {
+   "title": "Powerful storm threatens second tornado near Los Angeles",
+   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 00:37",
+   "category": "灾害天气",
+   "importance": "一般"
+  },
   {
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -406,15 +415,6 @@
    "published": "2027-01-01 12:10",
    "category": "政治军事",
    "importance": "重大"
-  },
-  {
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 10:52",
-   "category": "灾害天气",
-   "importance": "一般"
   },
   {
    "title": "California's Rose Parade postponed for first time ever over relentless storm",
