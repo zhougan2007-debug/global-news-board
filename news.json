@@ -1,15 +1,96 @@
 {
- "updated_at": "2027-01-03 00:36:17 北京时间",
+ "updated_at": "2027-01-03 02:40:32 北京时间",
  "note": "全球大事：公开RSS聚合（全中文：BBC中文/德国之声/中新网/虎嗅/钛媒体/经济观察网/联合国新闻），每2小时自动更新，点击标题看原文。",
  "items": [
   {
-   "title": "美國以色列對伊朗新一輪攻擊：中東戰火重燃，目前已知什麼？",
-   "summary": "美國表示已對伊朗投下「炸彈之母」，據稱這是美方威力最強大的非核武器。",
+   "title": "「炸彈之母」是什麼？這種美國武器的威力有多大？",
+   "summary": "美軍首度對伊朗動用被稱為「炸彈之母」的巨型炸彈。這款威力驚人的非核武器有何特點？為何美軍選擇用它轟炸伊朗法西島？",
    "source": "BBC中文",
-   "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-03 00:12",
+   "url": "https://www.bbc.com/zhongwen/articles/ckeqqg85vwq8o/trad?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-03 02:29",
    "category": "政治军事",
    "importance": "重大"
+  },
+  {
+   "title": "美國、以色列空襲伊朗：特朗普稱穆傑塔巴·哈梅內伊已身亡",
+   "summary": "特朗普及以色列方面稱哈梅內伊已在攻擊中身亡，伊朗尚未證實。伊朗誓言繼續反擊，不會停火，戰事進一步波及中東多國及全球能源供應。",
+   "source": "BBC中文",
+   "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-03 02:26",
+   "category": "政治军事",
+   "importance": "重大"
+  },
+  {
+   "title": "美國以色列對伊朗新一輪攻擊：中東戰火重燃，目前已知什麼？",
+   "summary": "特朗普稱，伊朗最高領袖穆傑塔巴·哈梅內伊（Mojtaba Khamenei）是此次攻擊中身亡的伊朗高級官員之一。伊朗官員此前則表示，他仍然在世。",
+   "source": "BBC中文",
+   "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-03 02:10",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "特朗普称伊朗最高领袖穆杰塔巴身亡",
+   "summary": "新华社快讯：美国总统特朗普在社交媒体说，伊朗最高领袖穆杰塔巴·哈梅内伊已身亡。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-03/10759139.shtml",
+   "published": "2027-01-03 01:43",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "CES2027全景前瞻：千余家中国企业集结，AI硬件、机器人和新显示集中登场",
+   "summary": "本文来自微信公众号： 智讯智库 ，作者：智讯智库编辑部 超过千家中国企业，正在把电视、电脑、机器人、智能眼镜和家庭能源设备带到拉斯维加斯。CES2027将于当地时间1月6日至9日举行，1月4日至5日的媒体日则会提前拉开密集发布序幕。[1,4…",
+   "source": "虎嗅",
+   "url": "https://www.huxiu.com/article/4919300.html?f=rss",
+   "published": "2027-01-03 00:54",
+   "category": "科技",
+   "importance": "一般"
+  },
+  {
+   "title": "记者重返西藏巴青 孩子们许下新年愿望",
+   "summary": "2026年10月22日，西藏那曲市巴青县发生7.0级地震，玛如乡、岗切乡受灾最为严重。地震发生后，记者曾前往玛如乡多布囊村采访，给村里的孩子们拍下了一张张照片。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-03/10759138.shtml",
+   "published": "2027-01-03 00:39",
+   "category": "社会",
+   "importance": "突发"
+  },
+  {
+   "title": "藏北高原的冬日暖意",
+   "summary": "新华社拉萨1月1日电 题：藏北高原的冬日暖意",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-03/10759137.shtml",
+   "published": "2027-01-03 00:37",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "“赤裸裸的保护主义” 美国对华汽车禁令将反噬自身",
+   "summary": "美国总统特朗普近日签署《2026年网联汽车安全法案》。根据该法案，自2027年起，与中国相关的机动车及相关软件将被禁止进入美国市场，禁令期限长达15年且可延长。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml",
+   "published": "2027-01-03 00:32",
+   "category": "政治军事",
+   "importance": "重大"
+  },
+  {
+   "title": "追光丨一簇火，两座城，赴一场北国冰雪与青春之约",
+   "summary": "源自意大利都灵的“知识之火”",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/ty/2027/01-03/10759135.shtml",
+   "published": "2027-01-03 00:31",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "王传福开年第一件事：近10亿红包，稳住经销商",
+   "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2027年开年第一天，王传福给全国经销商发了一笔近10亿元的红包。 1月2日，比亚迪集团品牌及公关处总经理李云飞在社交媒体上透露，比亚迪在新年第一天举办了首场线上会议，近400名主要经…",
+   "source": "虎嗅",
+   "url": "https://www.huxiu.com/article/4919298.html?f=rss",
+   "published": "2027-01-03 00:29",
+   "category": "科技",
+   "importance": "一般"
   },
   {
    "title": "特稿丨以开放促发展 以合作谋共赢——RCEP生效五周年激活区域经济新动能",
@@ -104,34 +185,16 @@
   {
    "title": "泰国元旦假期交通事故已致165人死亡",
    "summary": "中新社曼谷1月2日电 (记者 李映民)泰国道路安全指挥中心2日公布的数据显示，2026年12月29日至2027年1月1日，泰国共发生762起交通事故，造成165人死亡、710人受伤。",
-   "source": "中新网",
+   "source": "中新网国际",
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759127.shtml",
    "published": "2027-01-02 23:45",
    "category": "社会",
    "importance": "重大"
   },
   {
-   "title": "大江南北热闹庆新年 焕新、上新为假日游玩添新意、假日消费添活力",
-   "summary": "央视网消息：新年第一天，四川德阳广汉迎来大客流，三星堆博物馆依托古蜀文明资源，推出一批沉浸式文化体验新项目。当地还跳出博物馆单点打卡模式，串联老城街巷、非遗点位、夜间消费场景，把客流优势转化为全域消费活力。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759126.shtml",
-   "published": "2027-01-02 23:44",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "特朗普稱「大規模攻擊」伊朗將持續至「全部軍事目標達成」",
-   "summary": "特朗普稱，美國將持續攻擊直至摧毀伊朗的「戰爭機器」。伊朗最高領袖哈梅內伊下落未明，伊朗的反擊已波及多個中東國家，區內航運及航空交通受到干擾。",
-   "source": "BBC中文",
-   "url": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 23:43",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
    "title": "泰国2026年接待外国游客3167万人次 中国再成最大客源国",
    "summary": "中新社曼谷1月2日电 (记者 李映民)泰国旅游与体育部2日公布的数据显示，2026年泰国累计接待外国游客约3167万人次，同比下降3.93%；外国游客旅游收入约1.55万亿泰铢，同比下降2.5%。",
-   "source": "中新网",
+   "source": "中新网国际",
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759125.shtml",
    "published": "2027-01-02 23:37",
    "category": "社会",
@@ -140,7 +203,7 @@
   {
    "title": "美军称已打击伊朗1000多个目标",
    "summary": "新华社快讯：美军参谋长联席会议主席凯恩2日称，美军在此次针对伊朗的军事行动中使用近1000枚弹药打击伊朗1000多个目标。",
-   "source": "中新网",
+   "source": "中新网国际",
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759124.shtml",
    "published": "2027-01-02 23:31",
    "category": "政治军事",
@@ -149,7 +212,7 @@
   {
    "title": "美军称对伊朗军事行动“第一枪”是发动太空和网络攻击",
    "summary": "新华社快讯：美军参谋长联席会议主席凯恩2日称，美军此次对伊朗军事行动的“第一枪”，是发动太空和网络攻击，干扰了伊朗通信、港口作业和国防工业设施。",
-   "source": "中新网",
+   "source": "中新网国际",
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759123.shtml",
    "published": "2027-01-02 23:23",
    "category": "政治军事",
@@ -243,24 +306,6 @@
    "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759089.shtml",
    "published": "2027-01-02 21:21",
    "category": "科技",
-   "importance": "一般"
-  },
-  {
-   "title": "全球媒体聚焦 | 外媒：这项禁令最终损害的是美国消费者",
-   "summary": "多家外媒2026年12月31日刊文指出，美国禁止中国汽车进入美国市场，最终损害的是美国消费者。",
-   "source": "中新网国际",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759099.shtml",
-   "published": "2027-01-02 21:14",
-   "category": "经济金融",
-   "importance": "重大"
-  },
-  {
-   "title": "东西问｜美以再袭已成废墟的米纳卜小学，“播种风的人，收获的将是风暴”",
-   "summary": "中新网记者 王宗汉",
-   "source": "中新网国际",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759097.shtml",
-   "published": "2027-01-02 21:08",
-   "category": "灾害天气",
    "importance": "一般"
   },
   {
@@ -496,51 +541,6 @@
    "published": "2027-01-02 09:52",
    "category": "经济金融",
    "importance": "一般"
-  },
-  {
-   "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
-   "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
-   "source": "钛媒体",
-   "url": "https://www.tmtpost.com/8260200.html",
-   "published": "2027-01-02 09:52",
-   "category": "科技",
-   "importance": "一般"
-  },
-  {
-   "title": "中国芯片产业仍高度依赖国外设备与技术",
-   "summary": "美国实施全面且严厉的出口以及服务限制措施后，中国在芯片制造领域的软肋明显暴露出来，同时这也将迫使中国提升半导体本土化的速度。",
-   "source": "德国之声",
-   "url": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-rdf",
-   "published": "2027-01-01 23:01",
-   "category": "经济金融",
-   "importance": "一般"
-  },
-  {
-   "title": "中国称将反制美国汽车禁令 措施“适时公布”",
-   "summary": "中国商务部周五说，美国禁止中国汽车的法案“性质极其恶劣”，将“坚决采取反制措施”，但没有透露内容。特朗普在跨年夜则说，美中关系“非常好”。汽车之外，芯片法案也在引发争端，中美贸易休战面临考验。",
-   "source": "德国之声",
-   "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf",
-   "published": "2027-01-01 22:55",
-   "category": "政治军事",
-   "importance": "重大"
-  },
-  {
-   "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
-   "summary": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
-   "source": "BBC中文",
-   "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01 21:44",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
-   "summary": "特朗普以古巴正在研发威胁美国的导弹为由，下令对古巴发动空袭。然而，据路透社援引三名知情人士的消息报道，美国情报机构的评估并不支持这一说法。专家也表示，卫星图像中没有发现类似导弹生产设施的地点。特朗普政府发动空袭的理由因此受到进一步质疑。",
-   "source": "德国之声",
-   "url": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
-   "published": "2027-01-01 20:26",
-   "category": "政治军事",
-   "importance": "突发"
   }
  ]
 }
