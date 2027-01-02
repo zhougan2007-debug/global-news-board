@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """全球大事：抓公开 RSS，分类后生成 news.json。
 
-源（2027-01-02 本地验证均可通、可解析）：
-- BBC中文   https://feeds.bbci.co.uk/zhongwen/simp/rss.xml   (RSS 2.0)
-- BBC国际   https://feeds.bbci.co.uk/news/world/rss.xml     (RSS 2.0, 英文)
-- 德国之声中文 https://rss.dw.com/rdf/rss-chi-all           (RSS 1.0/RDF, dc:date)
-- 中新网即时 https://www.chinanews.com.cn/rss/scroll-news.xml (RSS 2.0)
+源（全中文，2027-01-02 本地验证可通、可解析、日期新鲜）：
+- BBC中文 / 德国之声中文 / 中新网即时+国际+财经 / 虎嗅 / 钛媒体 / 经济观察网 / 联合国新闻中文
+- 英文源 BBC国际 已去掉。人民网、FT中文网 RSS 为旧闻（2025/2026-11）不加；
+  新华网/央视/环球网/澎湃/财联社等无可用公开 RSS（404或不可解析）不加。
 失败保留旧 news.json，不覆盖为空。
 """
 import html
@@ -25,11 +24,16 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/1
 
 SOURCES = [
     ("BBC中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
-    ("BBC国际", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("德国之声", "https://rss.dw.com/rdf/rss-chi-all"),
     ("中新网", "https://www.chinanews.com.cn/rss/scroll-news.xml"),
+    ("中新网国际", "https://www.chinanews.com.cn/rss/world.xml"),
+    ("中新网财经", "https://www.chinanews.com.cn/rss/finance.xml"),
+    ("虎嗅", "https://www.huxiu.com/rss/0.xml"),
+    ("钛媒体", "https://www.tmtpost.com/rss.xml"),
+    ("经济观察网", "https://www.eeo.com.cn/rss.xml"),
+    ("联合国新闻", "https://news.un.org/feed/subscribe/zh/news/all/rss.xml"),
 ]
-PER_SOURCE_CAP = 20   # 每源最多取20条，避免高频源刷满
+PER_SOURCE_CAP = 12   # 每源最多取12条，避免高频源刷满
 MAX_ITEMS = 60
 
 # ---------------- 分类关键词（中英） ----------------
@@ -269,7 +273,7 @@ def main():
 
     data = {
         "updated_at": datetime.now(BJ).strftime("%Y-%m-%d %H:%M:%S 北京时间"),
-        "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
+        "note": "全球大事：公开RSS聚合（全中文：BBC中文/德国之声/中新网/虎嗅/钛媒体/经济观察网/联合国新闻），每2小时自动更新，点击标题看原文。",
         "items": items,
     }
     tmp = OUT + ".tmp"
