@@ -1,15 +1,195 @@
 {
- "updated_at": "2027-01-02 06:36:09 北京时间",
+ "updated_at": "2027-01-02 08:53:25 北京时间",
  "note": "全球大事：公开RSS聚合（BBC中文/BBC国际/德国之声/中新网），每2小时自动更新，点击标题看原文。",
  "items": [
   {
-   "title": "这些常见药千万别随便乱吃！严重时可能危及生命",
-   "summary": "“抗菌药物=消炎药”吗？",
+   "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
+   "summary": "当地时间2日凌晨，伊朗最高国家安全委员会秘书处就美以袭击伊朗发表声明。",
    "source": "中新网",
-   "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758798.shtml",
-   "published": "2027-01-02 06:30",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml",
+   "published": "2027-01-02 08:43",
+   "category": "政治军事",
+   "importance": "突发"
+  },
+  {
+   "title": "美媒称伊朗最高领袖位于马什哈德的地堡遭袭",
+   "summary": "美国《纽约时报》1月1日报道称，伊朗最高领袖穆杰塔巴位于马什哈德的地堡遭到打击。伊斯兰革命卫队总司令瓦希迪当时与穆杰塔巴在一起。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758817.shtml",
+   "published": "2027-01-02 08:40",
    "category": "社会",
    "importance": "一般"
+  },
+  {
+   "title": "美以袭击伊朗马什哈德造成2人死亡",
+   "summary": "当地时间2日凌晨，美以袭击伊朗马什哈德造成2人死亡，20人受伤。袭击现场清理工作正在进行，仍然有人员被困在废墟下。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758816.shtml",
+   "published": "2027-01-02 08:36",
+   "category": "政治军事",
+   "importance": "突发"
+  },
+  {
+   "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
+   "summary": "新华社快讯：据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
+   "published": "2027-01-02 08:21",
+   "category": "政治军事",
+   "importance": "突发"
+  },
+  {
+   "title": "美媒：美以对伊朗军事打击将持续数天",
+   "summary": "新华社华盛顿1月1日电(记者黄强 徐剑梅)据美国有线电视新闻网1日报道，多名消息人士说，美以联合军事打击伊朗预计将是一场持续数天的行动。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
+   "published": "2027-01-02 08:15",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+   "summary": "新华社快讯：美国国会参议院民主党领袖查克·舒默称，参议院民主党将动用一切可用的宪法工具来制约总统特朗普。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml",
+   "published": "2027-01-02 08:14",
+   "category": "政治军事",
+   "importance": "重要"
+  },
+  {
+   "title": "伊拉克首都巴格达传出爆炸声",
+   "summary": "新华社巴格达1月2日电(记者王泽宇 李军)据伊拉克媒体2日凌晨报道，伊拉克首都巴格达传出爆炸声。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml",
+   "published": "2027-01-02 08:12",
+   "category": "社会",
+   "importance": "突发"
+  },
+  {
+   "title": "多连发外链：伊朗战事最新进展",
+   "summary": "",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758811.shtml",
+   "published": "2027-01-02 07:44",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "source": "BBC国际",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02 07:42",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "以军证实与美军对伊朗发起联合军事打击",
+   "summary": "新华社耶路撒冷1月2日电(记者庞昕熠 黄耀漫)以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml",
+   "published": "2027-01-02 07:42",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "特朗普证实对伊朗发动新一轮军事打击",
+   "summary": "当地时间1月1日，美国总统特朗普在其社交媒体平台“真实社交”上发表声明，称当天晚间，美国动用导弹、航空力量和无人机对伊朗发动军事打击。(央视记者 许弢)",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
+   "published": "2027-01-02 07:30",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "消息称以色列试图刺杀伊朗最高领袖",
+   "summary": "当地时间2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+   "published": "2027-01-02 07:26",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "伊朗武装部队已向敌方目标发射导弹",
+   "summary": "当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。(总台记者 李健南)",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
+   "published": "2027-01-02 07:15",
+   "category": "政治军事",
+   "importance": "一般"
+  },
+  {
+   "title": "1月2日新闻早报",
+   "summary": "",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml",
+   "published": "2027-01-02 07:13",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+   "summary": "作为新版医保目录最受关注的创新疗法之一——CAR#8209;T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+   "published": "2027-01-02 07:09",
+   "category": "经济金融",
+   "importance": "一般"
+  },
+  {
+   "title": "耶路撒冷响起防空警报",
+   "summary": "新华社快讯：耶路撒冷2日凌晨响起防空警报。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
+   "published": "2027-01-02 07:05",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+   "summary": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+   "published": "2027-01-02 07:01",
+   "category": "社会",
+   "importance": "突发"
+  },
+  {
+   "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
+   "summary": "中新社巴黎1月1日电 (记者 李洋)冬季风暴“埃里克”当地时间1日袭击法国，导致多个地区交通受阻，民众的元旦假期出行受到干扰。风暴还造成全法40万户家庭停电。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
+   "published": "2027-01-02 06:59",
+   "category": "灾害天气",
+   "importance": "突发"
+  },
+  {
+   "title": "印尼中苏拉威西省洪灾致5人遇难 约12人失踪",
+   "summary": "中新社雅加达1月1日电 (记者 李志全)印度尼西亚中苏拉威西省帕里吉莫乌通县发生洪灾。截至1月1日，灾害已造成5人遇难，约12人失踪。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml",
+   "published": "2027-01-02 06:59",
+   "category": "灾害天气",
+   "importance": "重大"
+  },
+  {
+   "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
+   "summary": "中新社伦敦1月1日电 (记者 欧阳开宇)2027年元旦，伦敦市中心锣鼓喧天，一年一度的伦敦元旦大巡游热闹上演，以多彩演出共迎新年。伦敦华埠商会组织的华人方阵亮相巡游队伍，这也是商会连续第十年参与这项城市盛事。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
+   "published": "2027-01-02 06:58",
+   "category": "社会",
+   "importance": "一般"
+  },
+  {
+   "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+   "summary": "新华社快讯：据美国阿克西奥斯新闻网站1月1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。",
+   "source": "中新网",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
+   "published": "2027-01-02 06:57",
+   "category": "政治军事",
+   "importance": "突发"
   },
   {
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -27,15 +207,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-02 05:48",
    "category": "灾害天气",
-   "importance": "一般"
-  },
-  {
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considerin…",
-   "source": "BBC国际",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-02 04:52",
-   "category": "政治军事",
    "importance": "一般"
   },
   {
@@ -84,42 +255,6 @@
    "importance": "一般"
   },
   {
-   "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
-   "summary": "中新社西安1月1日电 (记者 张一辰)2027西安斯诺克大师挑战赛1日在陕西省体育馆开赛。奥沙利文、特鲁姆普、塞尔比、威廉姆斯、威尔逊等顶尖选手齐聚古城，在新年首日上演巅峰对决。胜负之外，亦展现出斯诺克在东方市场的发展态势，以及中国西部城市…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
-   "published": "2027-01-01 23:59",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
-   "summary": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
-   "published": "2027-01-01 23:48",
-   "category": "经济金融",
-   "importance": "一般"
-  },
-  {
-   "title": "军属电子凭证让优待服务和实惠触手可及",
-   "summary": "为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
-   "published": "2027-01-01 23:39",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
-   "summary": "据美国方面1月1日消息，美国总统特朗普2026年12月31日晚在佛罗里达州海湖庄园表示，美方在古巴问题上不排除任何选项，包括向古巴派遣地面部队。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
-   "published": "2027-01-01 23:32",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives…",
    "source": "BBC国际",
@@ -147,15 +282,6 @@
    "importance": "重大"
   },
   {
-   "title": "习言道｜2027，一起出发",
-   "summary": "伴随着习近平主席的新年贺词，2026年“十五五”开局良好，2027年新程再启。这一年，航母官兵在远海大洋刷新纪录，飞行员逐梦蓝天，居民搬进新居，骑手在“小哥驿站”喝上热水，新农人把粮食种好……你的2026，收获了怎样的改变？2027，又怀抱…",
-   "source": "中新网",
-   "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
-   "published": "2027-01-01 22:47",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
    "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
    "source": "BBC国际",
@@ -163,132 +289,6 @@
    "published": "2027-01-01 22:39",
    "category": "政治军事",
    "importance": "重大"
-  },
-  {
-   "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
-   "summary": "中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
-   "published": "2027-01-01 22:27",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
-   "summary": "中新社安徽黄山1月1日电 题：飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
-   "published": "2027-01-01 22:19",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "四十载灯火映长安 西安城墙新春灯会启幕",
-   "summary": "中新社西安1月1日电 (记者 杨英琦 梅镱泷)2027年1月1日晚，随着2027长安灯会亮灯仪式举行，西安城墙、西安大唐芙蓉园两处的数十组花灯次第点亮，有600多年历史的西安明城墙迎来第四十届新春灯会。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml",
-   "published": "2027-01-01 22:18",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
-   "summary": "中新社加德满都1月1日电 (记者 崔楠)中国驻尼泊尔大使馆1月1日向中新社记者证实，当天凌晨5时许，两名中国游客在尼泊尔博克拉费瓦湖自行划船返回酒店途中不慎落水，其中一人遇难。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
-   "published": "2027-01-01 22:12",
-   "category": "社会",
-   "importance": "重大"
-  },
-  {
-   "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
-   "summary": "中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
-   "published": "2027-01-01 21:59",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "足迹·2026",
-   "summary": "让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
-   "published": "2027-01-01 21:59",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
-   "summary": "“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml",
-   "published": "2027-01-01 21:58",
-   "category": "科技",
-   "importance": "一般"
-  },
-  {
-   "title": "广州元旦结婚登记量创历年单日新高",
-   "summary": "中新社广州1月1日电 (记者 蔡敏婕)2027年1月1日，广州各民政局婚姻登记处迎来领证高峰。截至当天19时，广州共办理结婚登记2662对，刷新广州历年单日结婚登记量纪录。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml",
-   "published": "2027-01-01 21:56",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "2026年，习近平总书记带领我们开局起步",
-   "summary": "时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml",
-   "published": "2027-01-01 21:56",
-   "category": "政治军事",
-   "importance": "一般"
-  },
-  {
-   "title": "中欧班列（合肥）累计开行超6600列",
-   "summary": "中新社合肥1月1日电 (记者 赵强)合肥国际内陆港发展有限公司2027年1月1日发布消息称，截至当日，中欧班列(合肥)累计开行超6600列(自然列，即实际发车趟数)，通达23个国家的192个国际站点；货源结构持续向高附加值产品优化。",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml",
-   "published": "2027-01-01 21:56",
-   "category": "经济金融",
-   "importance": "一般"
-  },
-  {
-   "title": "福州：百年银杏披金甲吸引民众",
-   "summary": "1月1日，位于福州烟台山历史风貌区的石厝教堂外，百年银杏树披上华丽的盛装，吸引不少市民和游客前来观赏拍照。石厝教堂始建于1856年，是一座由青石砌成、哥特式复兴风格的建筑。教堂前的银杏树至今有超过百年的历史，为一级古树名木。中新社记者 张斌…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758769.shtml",
-   "published": "2027-01-01 21:53",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "冷空气袭粤 深圳市民添衣出行",
-   "summary": "1月1日，受冷空气影响，广东深圳出现明显降温，市民戴围巾保暖。广东省气象局表示，元旦假期广东省气温逐日下降，粤北市县有5℃以下低温天气，高寒山区局地有冰（霜）冻，要注意做好防寒保暖工作。中新社记者 陈楚红 摄 1月1日，受冷空气影响，广东深…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758768.shtml",
-   "published": "2027-01-01 21:53",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "上海：游客在黄浦江畔体验冰雪乐趣",
-   "summary": "2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，这块场地是上海唯一一处建在黄浦江驳船上的400平方米真冰场。中新社记者 殷立勤 摄 2027年1月1日，游客在北外滩国客中心江上冰场溜冰，感受户外冰雪乐趣。据悉，…",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758765.shtml",
-   "published": "2027-01-01 21:52",
-   "category": "社会",
-   "importance": "一般"
-  },
-  {
-   "title": "厦金“小三通”客运航线2026年客流量超217万人次 创25年来单年最高纪录",
-   "summary": "资料图为2026年6月11日，搭乘厦金“小三通”前往金门的旅客在厦门五通客运码头办理相关手续。中新社记者 张斌 摄 图为2026年6月11日，厦门五通客运码头搭乘“小三通”前往金门的旅客排队等候登船。中新社记者 张斌 摄",
-   "source": "中新网",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml",
-   "published": "2027-01-01 21:51",
-   "category": "社会",
-   "importance": "一般"
   },
   {
    "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
